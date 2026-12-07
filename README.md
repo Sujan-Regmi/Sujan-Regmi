@@ -3,7 +3,7 @@ a learner focused on full-stack web development.<br>
 current tech stack includes:
 
 React for frontend development,
-FastAPI for backend development, 
+Expess.js for backend development, 
 
 <br><br>
 
